@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://x5ety6m0103v"]
+
+[ext_resource type="Script" uid="uid://cxbtq6xpygncn" path="res://result.gd" id="2_55jci"]
+[ext_resource type="Texture2D" uid="uid://4lqkia37sy4y" path="res://img/黒背景.png" id="3_mk788"]
+[ext_resource type="PackedScene" uid="uid://6o7fxp26ru0v" path="res://world.tscn" id="res://world.tscn"]
+
+[node name="result" unique_id=1137961271 instance=ExtResource("res://world.tscn")]
+script = ExtResource("2_55jci")
+
+[node name="Sprite2D" parent="." index="0" unique_id=1597890546]
+texture = ExtResource("3_mk788")
