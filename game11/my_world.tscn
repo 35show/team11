@@ -20,7 +20,7 @@ offset_bottom = 395.0
 text = "Q,Escキーで戻る"
 
 [node name="Takashi" parent="." index="2" unique_id=1239789849 instance=ExtResource("res://takashi.tscn")]
-position = Vector2(215, 388)
+position = Vector2(360, 388)
 
 [node name="Ita" parent="." index="3" unique_id=2132837894 instance=ExtResource("res://ita.tscn")]
-position = Vector2(394.99997, 410.99997)
+position = Vector2(1000, 700)
