@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://hfctgiy24gi6"
+path="res://.godot/imported/Hit-Punch03-1(Dry) 1.mp3-1fdecdb5d33c33109cfb4f0636043052.mp3str"
+
+[deps]
+
+source_file="res://music/Hit-Punch03-1(Dry) 1.mp3"
+dest_files=["res://.godot/imported/Hit-Punch03-1(Dry) 1.mp3-1fdecdb5d33c33109cfb4f0636043052.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

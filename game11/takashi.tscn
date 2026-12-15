@@ -77,6 +77,7 @@ animations = [{
 }]
 
 [node name="Takashi" unique_id=1239789849 instance=ExtResource("res://actor.tscn")]
+z_index = 1
 script = ExtResource("2_fbu83")
 
 [node name="Sprite2D" parent="." index="0" unique_id=712688549]
