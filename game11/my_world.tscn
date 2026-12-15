@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://swr4c5kaffkc" path="res://my_world.gd" id="2_1u75a"]
 [ext_resource type="Texture2D" uid="uid://c0gxdjp732vim" path="res://img/gamescreen.png" id="3_cery3"]
+[ext_resource type="AudioStream" uid="uid://ctg16bjwefdgx" path="res://music/Slapstick_Stomp.mp3" id="6_ildj8"]
 [ext_resource type="PackedScene" uid="uid://r3uedqsg0uyc" path="res://ita.tscn" id="res://ita.tscn"]
 [ext_resource type="PackedScene" uid="uid://bx4gat8pxlida" path="res://takashi.tscn" id="res://takashi.tscn"]
 [ext_resource type="PackedScene" uid="uid://6o7fxp26ru0v" path="res://world.tscn" id="res://world.tscn"]
@@ -23,4 +24,8 @@ text = "Q,Escキーで戻る"
 position = Vector2(360, 388)
 
 [node name="Ita" parent="." index="3" unique_id=2132837894 instance=ExtResource("res://ita.tscn")]
+visible = false
 position = Vector2(1000, 700)
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." index="4" unique_id=683016456]
+stream = ExtResource("6_ildj8")

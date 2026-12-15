@@ -3,7 +3,11 @@
 [ext_resource type="Script" uid="uid://dpqq2i4lqxnkt" path="res://takashi.gd" id="2_fbu83"]
 [ext_resource type="Texture2D" uid="uid://cy52mjaq4ih5e" path="res://img/隆nl.png" id="3_fhvld"]
 [ext_resource type="Texture2D" uid="uid://dyex6qp77nnwv" path="res://img/隆 keri.png" id="4_fhvld"]
+[ext_resource type="Texture2D" uid="uid://dp7sarij8cns3" path="res://img/隆keri 中.png" id="4_rva1q"]
 [ext_resource type="Texture2D" uid="uid://bpmlbjhic6e1f" path="res://img/隆.png" id="5_8d7rp"]
+[ext_resource type="Texture2D" uid="uid://wm7n2m6n2xj4" path="res://img/隆　中.png" id="6_u6wcc"]
+[ext_resource type="Texture2D" uid="uid://bgcy3wxwyu5lv" path="res://img/隆pnch 中.png" id="8_s7liq"]
+[ext_resource type="Texture2D" uid="uid://bsjdfey8uwojt" path="res://img/隆pnch 逆.png" id="9_pg1d8"]
 [ext_resource type="PackedScene" uid="uid://bpyevpyu03sxt" path="res://actor.tscn" id="res://actor.tscn"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ge2lr"]
@@ -17,10 +21,24 @@ animations = [{
 "texture": ExtResource("3_fhvld")
 }, {
 "duration": 1.0,
+"texture": ExtResource("4_rva1q")
+}, {
+"duration": 1.0,
 "texture": ExtResource("4_fhvld")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_rva1q")
 }],
 "loop": 1,
 "name": &"kick",
+"speed": 16.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_fhvld")
+}],
+"loop": 1,
+"name": &"mati",
 "speed": 8.0
 }, {
 "frames": [{
@@ -28,11 +46,34 @@ animations = [{
 "texture": ExtResource("3_fhvld")
 }, {
 "duration": 1.0,
+"texture": ExtResource("6_u6wcc")
+}, {
+"duration": 1.0,
 "texture": ExtResource("5_8d7rp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_u6wcc")
 }],
 "loop": 1,
-"name": &"punch",
-"speed": 8.0
+"name": &"punch_L",
+"speed": 16.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_fhvld")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_s7liq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_pg1d8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_s7liq")
+}],
+"loop": 1,
+"name": &"punch_R",
+"speed": 16.0
 }]
 
 [node name="Takashi" unique_id=1239789849 instance=ExtResource("res://actor.tscn")]
@@ -48,4 +89,4 @@ shape = SubResource("CapsuleShape2D_ge2lr")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." index="3" unique_id=789676777]
 sprite_frames = SubResource("SpriteFrames_o76t6")
-animation = &"kick"
+animation = &"mati"
