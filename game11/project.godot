@@ -14,6 +14,10 @@ config/name="godot_template"
 run/main_scene="uid://c4e2u1pet2347"
 config/features=PackedStringArray("4.7", "Forward Plus")
 
+[autoload]
+
+Global="*uid://t8midfv3x5sf"
+
 [display]
 
 window/size/viewport_width=1280

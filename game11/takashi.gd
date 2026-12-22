@@ -12,7 +12,7 @@ func _ready() -> void:
 func _process(delta: float) :
 	i=i-1
 	if Input.is_action_pressed("space"):
-		if sposi == 0:
+		if sposi == 0 and Global.tome == 0:
 			$AnimatedSprite2D.animation = "punch_L"
 			i = 15
 			$AnimatedSprite2D.stop()
@@ -22,7 +22,8 @@ func _process(delta: float) :
 		sposi = 1
 		
 	if not Input.is_action_pressed("space"):
-		sposi = 0
+		if Global.tome == 0:
+			sposi = 0
 		
 		
 

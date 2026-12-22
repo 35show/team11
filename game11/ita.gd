@@ -23,11 +23,11 @@ func _process(delta: float) -> void:
 	if not Input.is_action_pressed("space"):
 		sposi = 0
 		
-	if kekka == 0:
+	if kekka == 0 and Global.tome == 0:
 		x = x - 20
 		y = (1.0/570.0)*(x-520.0)*(x-520.0)+350.0
 		
-	elif kekka == 1:
+	elif kekka == 1 and Global.tome == 0:
 		x = x + 40
 		
 	position.x = x

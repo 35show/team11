@@ -9,3 +9,9 @@ script = ExtResource("2_55jci")
 
 [node name="Sprite2D" parent="." index="0" unique_id=1597890546]
 texture = ExtResource("3_mk788")
+
+[node name="Label" parent="CanvasLayer" parent_id_path=PackedInt32Array(1596799062) index="0" unique_id=358788487]
+offset_left = 452.0
+offset_top = 316.0
+offset_right = 644.0
+offset_bottom = 404.0
