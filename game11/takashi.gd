@@ -12,12 +12,17 @@ func _ready() -> void:
 func _process(delta: float) :
 	i=i-1
 	if Input.is_action_pressed("space"):
-		if sposi == 0 and Global.tome == 0:
+		if sposi == 0 and Global.tome == 0 and Global.ver != 1:
 			$AnimatedSprite2D.animation = "punch_L"
-			i = 15
 			$AnimatedSprite2D.stop()
 			$AnimatedSprite2D.play()
-			# See the note below about the following boolean assignment.
+			i = 15
+		elif sposi == 0 and Global.tome == 0 and Global.ver == 1:
+			$AnimatedSprite2D.animation = "punch_R"
+			$AnimatedSprite2D.stop()
+			$AnimatedSprite2D.play()
+			i = 15
+		# See the note below about the following boolean assignment.
 		
 		sposi = 1
 		

@@ -5,6 +5,7 @@
 [ext_resource type="AudioStream" uid="uid://ctg16bjwefdgx" path="res://music/Slapstick_Stomp.mp3" id="6_ildj8"]
 [ext_resource type="AudioStream" uid="uid://hfctgiy24gi6" path="res://music/Hit-Punch03-1(Dry) 1.mp3" id="6_x20wr"]
 [ext_resource type="AudioStream" uid="uid://4kuo6fruoiq" path="res://music/剣の素振り2.mp3" id="7_x20wr"]
+[ext_resource type="AudioStream" uid="uid://cteulrgjmetnd" path="res://music/剣の素振り1.mp3" id="8_egp3a"]
 [ext_resource type="PackedScene" uid="uid://bx4gat8pxlida" path="res://takashi.tscn" id="res://takashi.tscn"]
 [ext_resource type="PackedScene" uid="uid://6o7fxp26ru0v" path="res://world.tscn" id="res://world.tscn"]
 
@@ -34,3 +35,6 @@ volume_db = 10.0
 [node name="SE2" type="AudioStreamPlayer" parent="." index="5" unique_id=1519525730]
 stream = ExtResource("7_x20wr")
 volume_db = 20.0
+
+[node name="SE3" type="AudioStreamPlayer" parent="." index="6" unique_id=1663767515]
+stream = ExtResource("8_egp3a")

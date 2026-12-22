@@ -2,6 +2,8 @@
 
 [ext_resource type="Script" uid="uid://cycgrsfqi5j1i" path="res://ita.gd" id="2_40snc"]
 [ext_resource type="Texture2D" uid="uid://x2nyykc7qqnn" path="res://img/dougu_board_wood.png" id="3_7666t"]
+[ext_resource type="AudioStream" uid="uid://hfctgiy24gi6" path="res://music/Hit-Punch03-1(Dry) 1.mp3" id="4_40snc"]
+[ext_resource type="AudioStream" uid="uid://cteulrgjmetnd" path="res://music/剣の素振り1.mp3" id="5_7666t"]
 [ext_resource type="PackedScene" uid="uid://bpyevpyu03sxt" path="res://actor.tscn" id="res://actor.tscn"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8b8dm"]
@@ -19,5 +21,12 @@ position = Vector2(2.631594, 5.26316)
 shape = SubResource("RectangleShape2D_8b8dm")
 
 [node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." index="3" unique_id=744455490]
+
+[node name="SE" type="AudioStreamPlayer" parent="." index="4" unique_id=1276627201]
+stream = ExtResource("4_40snc")
+volume_db = 10.0
+
+[node name="SE2" type="AudioStreamPlayer" parent="." index="5" unique_id=180886613]
+stream = ExtResource("5_7666t")
 
 [connection signal="screen_exited" from="VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_exited"]

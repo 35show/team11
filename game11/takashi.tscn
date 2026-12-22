@@ -90,4 +90,5 @@ shape = SubResource("CapsuleShape2D_ge2lr")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." index="3" unique_id=789676777]
 sprite_frames = SubResource("SpriteFrames_o76t6")
-animation = &"mati"
+animation = &"punch_L"
+frame_progress = 0.4724729
